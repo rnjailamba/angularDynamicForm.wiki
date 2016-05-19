@@ -1,7 +1,0 @@
-Angular schema form
-asf bootstrap ex https://github.com/Minisai/angular-schema-form
-related dropdown https://github.com/json-schema-form/angular-schema-form/issues?utf8=%E2%9C%93&q=plunker
-date picker https://github.com/json-schema-form/angular-schema-form/issues/94
-			https://github.com/leandropio/angular-schema-form-datepicker
-			https://github.com/json-schema-form/angular-schema-form/issues/201
-			https://github.com/Textalk/angular-schema-form-datepicker
